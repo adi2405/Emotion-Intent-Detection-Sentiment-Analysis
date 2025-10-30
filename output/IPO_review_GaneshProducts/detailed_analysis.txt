@@ -1,0 +1,43 @@
+============================================================
+COMPLETE MEDIA ANALYSIS
+============================================================
+
+Dominant Emotion: neutral
+Overall Sentiment: positive (0.54)
+Primary Intent: Review/Opinion
+
+Emotion Scores:
+  neutral: 70.32%
+  surprise: 24.26%
+  joy: 2.30%
+  anger: 1.06%
+  sadness: 0.98%
+  disgust: 0.67%
+  fear: 0.41%
+
+Sentiment Breakdown:
+  Positive: 0.536
+  Neutral: 0.370
+  Negative: 0.094
+
+Intent Scores:
+  Review/Opinion: 0.202
+  Informative/News: 0.139
+  Story/Narrative: 0.130
+  Personal Experience: 0.129
+  Educational/Tutorial: 0.123
+  Motivational: 0.119
+  Social Awareness: 0.035
+  Religious/Spiritual: 0.032
+  Comedy or Satire: 0.028
+  Technology or Product Demo: 0.024
+  Political/Opinion: 0.023
+  Entertainment: 0.015
+
+Summary:
+Ganesh consumer products is a company based in Kolkata. It makes wheat based derivatives like maida, suji, dalia and east india. It is the biggest packaged flower making company.
+
+============================================================
+TRANSCRIPT
+============================================================
+Ganesh consumer products. Yes, this IPO is open today. In fact, this IPO is out for a week. Some are closing, some new ones are open today. Many IPOs are opening tomorrow. So it is going to be a busy week. But yes, it should be. Because it is Navaratra time, so it has come out in IPOs. And it has come out in the Indian economy. And today I am going to talk about a company. Ganesh consumer products. Yes. Ganesh consumer products is a company based in Kolkata which makes wheat based derivatives like maida, suji, dalia and east india. In fact, it is the biggest packaged flower making company. And it has a very big infrastructure, work is big, it has volumes, but it is a low margin game. This is also something to understand. In fact, I have seen some fundamentals. One is IPO 100 30 crore is fresh issue and 45 crore is OFS. So overall and thirdly 233 crore is OFS from other shareholders. So overall 408 crore is the issue size. And when I was looking at the fundamentals of the company, I didn't find it very impressive very frankly. But yes, their brand is very big, the flagship brand Ganesh. and around 11 products and around 94 SKUs i.e Spices, Ethnic Snacks, Satu Variants they have made a wide range in the last 3 years B2C and B2B operations are also there and they have made good trade channels and have built a big business infrastructure so there are 28 C&F agents, 9 Super Stockists, 972 Distributors these are all the things and product portfolio as I mentioned earlier, now they are making some diabetes control gluten free flour, chocolate sattu and all these turmeric spices, everything is looking good, but the thing which is not looking good is valuation, because I feel that valuation is very important, you have to leave it on the table for investors, then money is made. and I feel that the growth of revenue is 11-12% and EBITDA margins are also on the lower side. Net profit margins are also less in these products. In fact, trading items are there. And the growth of PAD is definitely good. But overall I feel that in this IPO, without investing money now, when this listing is done and if it is found in the future in corrected valuations, then we will... IPOs will definitely explore this company at that time. Finally, this opinion is coming from Tradeship Research Team.

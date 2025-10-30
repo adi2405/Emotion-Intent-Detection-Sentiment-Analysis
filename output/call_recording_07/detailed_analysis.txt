@@ -1,0 +1,43 @@
+============================================================
+COMPLETE MEDIA ANALYSIS
+============================================================
+
+Dominant Emotion: sadness
+Overall Sentiment: negative (0.86)
+Primary Intent: Personal Experience
+
+Emotion Scores:
+  sadness: 52.06%
+  neutral: 28.94%
+  anger: 8.78%
+  surprise: 5.20%
+  disgust: 3.07%
+  fear: 1.72%
+  joy: 0.22%
+
+Sentiment Breakdown:
+  Positive: 0.011
+  Neutral: 0.127
+  Negative: 0.862
+
+Intent Scores:
+  Personal Experience: 0.228
+  Informative/News: 0.150
+  Review/Opinion: 0.124
+  Story/Narrative: 0.107
+  Motivational: 0.088
+  Technology or Product Demo: 0.078
+  Comedy or Satire: 0.045
+  Social Awareness: 0.042
+  Political/Opinion: 0.039
+  Educational/Tutorial: 0.037
+  Entertainment: 0.032
+  Religious/Spiritual: 0.028
+
+Summary:
+The HD2771 hard drive I ordered was supposed to arrive three days ago and I haven't received any updates. The tracking information online is useless. I need this for my business and this delay is causing problems.
+
+============================================================
+TRANSCRIPT
+============================================================
+I'm calling about the HD2771 hard drive I ordered. This is Linda Garcia and the order number is 654-321. It was supposed to arrive three days ago and I haven't received any updates. The tracking information online is useless. I need this for my business and this delay is causing problems. Can you please look into this and tell me where my order is?

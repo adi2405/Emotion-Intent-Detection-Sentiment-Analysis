@@ -1,0 +1,43 @@
+============================================================
+COMPLETE MEDIA ANALYSIS
+============================================================
+
+Dominant Emotion: neutral
+Overall Sentiment: neutral (0.63)
+Primary Intent: Personal Experience
+
+Emotion Scores:
+  neutral: 73.46%
+  surprise: 18.95%
+  joy: 4.40%
+  anger: 1.27%
+  sadness: 1.24%
+  disgust: 0.35%
+  fear: 0.33%
+
+Sentiment Breakdown:
+  Positive: 0.357
+  Neutral: 0.635
+  Negative: 0.008
+
+Intent Scores:
+  Personal Experience: 0.203
+  Motivational: 0.171
+  Review/Opinion: 0.153
+  Informative/News: 0.108
+  Technology or Product Demo: 0.078
+  Comedy or Satire: 0.055
+  Story/Narrative: 0.052
+  Entertainment: 0.050
+  Social Awareness: 0.047
+  Educational/Tutorial: 0.036
+  Political/Opinion: 0.026
+  Religious/Spiritual: 0.021
+
+Summary:
+Mike Johnson wants to buy the Game Console X and an extra game controller Y. He's hoping to get it by the weekend. You guys got any deals on those right now? How fast can you ship it to me?
+
+============================================================
+TRANSCRIPT
+============================================================
+Hey, I want to order that new game console, the Game Console X, and an extra game controller Y. This is Mike Johnson. You guys got any deals on those right now? And how fast can you ship it to me? I'm hoping to get it by the weekend.
